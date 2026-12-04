@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    background: darkslategray;
+    padding: 16px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 24px;
+    padding: 6px 10px;
+}
+
+.nav-links a:hover {
+    background: royalblue;
+    border-radius: 4px;
+}
+
+.hero {
+    background: midnightblue;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+.hero h1 {
+    font-size: 36px;
+}
+
+.content {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 30px 70px;
+    line-height: 1.8;
+}
+.spacer {
+    height: 500px;
+}
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 12px 16px;
+    }
+
+    .nav-links a {
+        margin-left: 12px;
+    }
+}
